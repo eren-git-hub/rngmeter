@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hypixel Skyblock RNG Meter Optimizer | Best Selectable Drops</title>
+  <meta name="description" content="Calculate and find the most profitable selectable drop for Slayers, Catacombs, Crystal Nucleus, and Experimentation Table RNG Meters in Hypixel Skyblock using live prices.">
+  <link rel="stylesheet" href="index.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="theme-slayers">
+  <div class="app-container">
+    
+    <!-- Sidebar Tab Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12,2A10,10,0,0,0,2,12a9.89,9.89,0,0,0,2.26,6.33l-2,2a1,1,0,0,0-.21,1.09A1,1,0,0,0,3,22h9a10,10,0,0,0,0-20ZM12,20H5.41l1.5-1.5A1,1,0,0,0,7,17.79,8,8,0,1,1,12,20Z"/>
+          </svg>
+        </div>
+        <span class="brand-text">RNG Meter Opt</span>
+      </div>
+      
+      <nav class="nav-menu">
+        <button class="nav-item slayers active" data-category="slayers" id="nav-slayers">
+          <span class="icon-dot"></span>
+          <span>Slayer Meters</span>
+        </button>
+        <button class="nav-item catacombs" data-category="catacombs" id="nav-catacombs">
+          <span class="icon-dot"></span>
+          <span>Catacombs</span>
+        </button>
+        <button class="nav-item nucleus" data-category="nucleus" id="nav-nucleus">
+          <span class="icon-dot"></span>
+          <span>Crystal Nucleus</span>
+        </button>
+        <button class="nav-item experiments" data-category="experiments" id="nav-experiments">
+          <span class="icon-dot"></span>
+          <span>Experiments</span>
+        </button>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div class="api-status">
+          <span class="status-indicator" id="status-indicator"></span>
+          <span id="status-text">Standby (Using cached/manual prices)</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="main-content">
+      
+      <!-- Top Header Row -->
+      <header class="app-header">
+        <div class="header-title-area">
+          <h1 style="display:none;">Hypixel Skyblock RNG Meter Optimizer</h1> <!-- Hidden H1 for SEO -->
+          <h2>RNG Meter Optimizer</h2>
+          <p>Find the most profitable selectable drop per RNG point</p>
+        </div>
+        
+        <!-- Live Stats Panel -->
+        <div class="global-stats-card">
+          <div class="stat-item">
+            <span class="stat-label">Last Refreshed</span>
+            <span class="stat-value" id="last-refreshed-time" style="font-size: 0.9rem;">Never</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Active Floor/Boss Tab Bar Selector -->
+      <section class="sub-tabs-container" id="sub-tabs-container">
+        <!-- Renders dynamically from JS -->
+      </section>
+
+      <!-- Config Inputs & Recommendation Output -->
+      <section class="config-grid">
+        <!-- Meter Config Fields Card -->
+        <div id="config-panel-container">
+          <!-- Renders dynamically from JS -->
+        </div>
+        
+        <!-- Recommendation Display Card -->
+        <div id="recommendation-card-container">
+          <!-- Renders dynamically from JS -->
+        </div>
+      </section>
+
+      <!-- Optimization Table Panel -->
+      <section id="table-container">
+        <!-- Renders dynamically from JS -->
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
